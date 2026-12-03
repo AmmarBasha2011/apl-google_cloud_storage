@@ -135,7 +135,6 @@ GOOGLE_CLOUD_STORAGE_FUNCS = {
     "جوجل_ستورج_كلاود_ستوراج_ترانسفير_ماناجير_وبلود_تشونكس_كونكورينتلي": "google.cloud.storage.transfer_manager.upload_chunks_concurrently",
     "جوجل_ستورج_كلاود_ستوراج_ترانسفير_ماناجير_وبلود_كثير": "google.cloud.storage.transfer_manager.upload_many",
     "جوجل_ستورج_كلاود_ستوراج_ترانسفير_ماناجير_وبلود_كثير_فروم_فيليناميس": "google.cloud.storage.transfer_manager.upload_many_from_filenames",
-    "جوجل_ستورج_كلاود_ستوراج_جربك_كلينت_جربك_كلينت": "google.cloud.storage.grpc_client.GrpcClient",
     "جوجل_ستورج_كلاود_ستوراج_فيليو_بلوب_ريدير": "google.cloud.storage.fileio.BlobReader",
     "جوجل_ستورج_كلاود_ستوراج_فيليو_بلوب_ريدير_أغلق": "google.cloud.storage.fileio.BlobReader.close",
     "جوجل_ستورج_كلاود_ستوراج_فيليو_بلوب_ريدير_ابحث": "google.cloud.storage.fileio.BlobReader.seek",
@@ -275,7 +274,7 @@ GOOGLE_CLOUD_STORAGE_CONSTS = {
     "جوجل_ستورج_كلاود_ستوراج_يام_ستوراج_يديتور_ROLE": "google.cloud.storage.iam.STORAGE_EDITOR_ROLE",
 }
 
-IMPORT_MODULES = ['google.cloud.storage', 'google.cloud.storage.acl', 'google.cloud.storage.batch', 'google.cloud.storage.blob', 'google.cloud.storage.bucket', 'google.cloud.storage.client', 'google.cloud.storage.constants', 'google.cloud.storage.exceptions', 'google.cloud.storage.fileio', 'google.cloud.storage.grpc_client', 'google.cloud.storage.hmac_key', 'google.cloud.storage.iam', 'google.cloud.storage.ip_filter', 'google.cloud.storage.notification', 'google.cloud.storage.retry', 'google.cloud.storage.transfer_manager']
+IMPORT_MODULES = ['google.cloud.storage', 'google.cloud.storage.acl', 'google.cloud.storage.batch', 'google.cloud.storage.blob', 'google.cloud.storage.bucket', 'google.cloud.storage.client', 'google.cloud.storage.constants', 'google.cloud.storage.exceptions', 'google.cloud.storage.fileio', 'google.cloud.storage.hmac_key', 'google.cloud.storage.iam', 'google.cloud.storage.ip_filter', 'google.cloud.storage.notification', 'google.cloud.storage.retry', 'google.cloud.storage.transfer_manager']
 IMPORT_CHECK = r"(?<![\w.])(?:google.cloud.storage)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 

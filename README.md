@@ -24,7 +24,7 @@ pip install google-cloud-storage
 
 ## الكلمات اللي بتضيفها
 
-**261 عنصراً عربياً** (الدوال: 186، الثوابت: 75).
+**260 عنصراً عربياً** (الدوال: 185، الثوابت: 75).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -154,7 +154,6 @@ pip install google-cloud-storage
 | `جوجل_ستورج_كلاود_ستوراج_ترانسفير_ماناجير_وبلود_تشونكس_كونكورينتلي` | `google.cloud.storage.transfer_manager.upload_chunks_concurrently` | دالة |
 | `جوجل_ستورج_كلاود_ستوراج_ترانسفير_ماناجير_وبلود_كثير` | `google.cloud.storage.transfer_manager.upload_many` | دالة |
 | `جوجل_ستورج_كلاود_ستوراج_ترانسفير_ماناجير_وبلود_كثير_فروم_فيليناميس` | `google.cloud.storage.transfer_manager.upload_many_from_filenames` | دالة |
-| `جوجل_ستورج_كلاود_ستوراج_جربك_كلينت_جربك_كلينت` | `google.cloud.storage.grpc_client.GrpcClient` | دالة |
 | `جوجل_ستورج_كلاود_ستوراج_فيليو_بلوب_ريدير` | `google.cloud.storage.fileio.BlobReader` | دالة |
 | `جوجل_ستورج_كلاود_ستوراج_فيليو_بلوب_ريدير_أغلق` | `google.cloud.storage.fileio.BlobReader.close` | دالة |
 | `جوجل_ستورج_كلاود_ستوراج_فيليو_بلوب_ريدير_ابحث` | `google.cloud.storage.fileio.BlobReader.seek` | دالة |
